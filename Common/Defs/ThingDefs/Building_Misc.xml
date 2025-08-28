@@ -53,11 +53,11 @@
         </statBases>
         <size>(2,1)</size>
         <costList>
-          <Steel>300</Steel>
-          <Plasteel>40</Plasteel>
+          <Steel>150</Steel>
+          <Plasteel>30</Plasteel>
           <SignalChip>1</SignalChip>
           <PowerfocusChip>1</PowerfocusChip>
-          <ComponentIndustrial>24</ComponentIndustrial>
+          <ComponentIndustrial>6</ComponentIndustrial>
         </costList>
         <researchPrerequisites>
           <li>SmallWastepackAtomizer</li>
@@ -133,14 +133,12 @@
         </statBases>
         <size>(5,4)</size>
         <costList>
-          <Steel>3200</Steel>
-          <Plasteel>500</Plasteel>
-          <Gold>100</Gold>
-          <ComponentSpacer>32</ComponentSpacer>
-          <ComponentIndustrial>12</ComponentIndustrial>
-          <SignalChip>3</SignalChip>
-          <PowerfocusChip>2</PowerfocusChip>
-          <NanostructuringChip>2</NanostructuringChip>
+          <Steel>1000</Steel>
+          <Plasteel>200</Plasteel>
+          <ComponentSpacer>4</ComponentSpacer>
+          <SignalChip>1</SignalChip>
+          <PowerfocusChip>1</PowerfocusChip>
+          <NanostructuringChip>1</NanostructuringChip>
         </costList>
         <researchPrerequisites>
           <li>LargeWastepackAtomizer</li>
