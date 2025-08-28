@@ -4,6 +4,9 @@
 	<ResearchTabDef>
 		<defName>ImprovedWastepackAtomizer</defName>
 		<label>Improved Atomizers</label>
+		<generalTitle>Improved Wastepack Atomizers</generalTitle>
+    	<generalDescription>Learn to make more versatile models of the atomizer to suit different use cases.</generalDescription>
+
 	</ResearchTabDef>
 
 </Defs>
